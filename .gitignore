@@ -1,0 +1,15 @@
+# Ignore node_modules
+/backend/node_modules
+/frontend/node_modules
+
+# Ignore frontend build files
+/frontend/dist
+/frontend/.vite
+
+# Ignore environment files
+.env
+.env.*
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
